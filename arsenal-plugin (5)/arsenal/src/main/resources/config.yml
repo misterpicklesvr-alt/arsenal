@@ -1,0 +1,12 @@
+# Arsenal config
+# Make weapons unbreakable?
+unbreakable: true
+
+# Register crafting recipes so players can craft the weapons?
+# (Set to false if you only want to hand them out with /arsenal give.)
+recipes: true
+
+# Use the custom textures from the Arsenal resource pack?
+# Needs the resource pack installed, otherwise items show as missing textures.
+# Set to false to use the normal vanilla item looks.
+custom-textures: true
