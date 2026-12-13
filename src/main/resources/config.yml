@@ -1,0 +1,7 @@
+# Arsenal config
+# Make weapons unbreakable?
+unbreakable: true
+
+# Register crafting recipes so players can craft the weapons?
+# (Set to false if you only want to hand them out with /arsenal give.)
+recipes: true
