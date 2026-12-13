@@ -1,0 +1,15 @@
+name: Arsenal
+version: '${project.version}'
+main: dev.arsenal.ArsenalPlugin
+api-version: '1.21.11'
+description: Custom weapons with passives and right-click abilities.
+author: you
+commands:
+  arsenal:
+    description: List or give custom weapons.
+    usage: /arsenal <list|give <weapon|all> [player]>
+    aliases: [arms]
+permissions:
+  arsenal.give:
+    description: Allows /arsenal give.
+    default: op
